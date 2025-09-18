@@ -1,0 +1,181 @@
+@font-face {
+  font-family: "Inter";
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+  src: url("../../fonts/Inter-Thin.woff") format("woff");
+}
+@font-face {
+  font-family: "Inter";
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+  src: url("../../fonts/Inter-ExtraLight.woff") format("woff");
+}
+@font-face {
+  font-family: "Inter";
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+  src: url("../../fonts/Inter-Light.woff") format("woff");
+}
+@font-face {
+  font-family: "Inter";
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  src: url("../../fonts/Inter-Regular.woff") format("woff");
+}
+@font-face {
+  font-family: "Inter";
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+  src: url("../../fonts/Inter-Italic.woff") format("woff");
+}
+@font-face {
+  font-family: "Inter";
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+  src: url("../../fonts/Inter-Medium.woff") format("woff");
+}
+@font-face {
+  font-family: "Inter";
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+  src: url("../../fonts/Inter-SemiBold.woff") format("woff");
+}
+@font-face {
+  font-family: "Inter";
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+  src: url("../../fonts/Inter-Bold.woff") format("woff");
+}
+@font-face {
+  font-family: "Inter";
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+  src: url("../../fonts/Inter-ExtraBold.woff") format("woff");
+}
+@font-face {
+  font-family: "Inter";
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+  src: url("../../fonts/Inter-Black.woff") format("woff");
+}
+:root {
+  --width-content-xxl: 1040px;
+  --width-content-xl: 1200px;
+  --width-content-lg: 99%;
+  --width-content-md: 99%;
+  --width-content-sm: 99%;
+  --width-content-xs: 99%;
+}
+
+.section_content_center {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-left: 5vw;
+  padding-right: 5vw;
+}
+@media all and (max-width: 1440px) {
+  .section_content_center {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+}
+
+.content_wrapper {
+  max-width: var(--width-content-xxl);
+  width: 100%;
+}
+
+@media all and (max-width: 1440px) {
+  .content-wrapper {
+    max-width: var(--width-content-xl);
+  }
+}
+@media all and (max-width: 1024px) {
+  .content-wrapper {
+    max-width: var(--width-content-lg);
+  }
+}
+@media all and (max-width: 768px) {
+  .content-wrapper {
+    max-width: var(--width-content-md);
+  }
+}
+@media all and (max-width: 576px) {
+  .content-wrapper {
+    max-width: var(--width-content-sm);
+  }
+}
+@media all and (max-width: 320px) {
+  .content-wrapper {
+    max-width: var(--width-content-xs);
+  }
+}
+html,
+body {
+  overflow-x: hidden;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Inter", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #0f0f0f;
+  position: relative;
+  overflow-y: hidden;
+}
+body::before {
+  content: "";
+  position: absolute;
+  bottom: 0vw;
+  left: 0vw;
+  width: 60vw;
+  max-width: 400px;
+  height: auto;
+  aspect-ratio: 450/600;
+  background-image: url("../img/img-left-down.webp");
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  z-index: -1;
+}
+@media all and (max-width: 768px) {
+  body::before {
+    width: 40vw;
+  }
+}
+@media all and (max-width: 576px) {
+  body::before {
+    aspect-ratio: 450/900;
+  }
+}
+
+h1,
+h2 {
+  margin: 0;
+}
+
+a {
+  text-decoration: none;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}/*# sourceMappingURL=index.css.map */
